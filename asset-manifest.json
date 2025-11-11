@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/React/static/css/main.f885cdef.css",
+    "main.js": "/React/static/js/main.993a054f.js",
+    "static/js/453.f9f0f2df.chunk.js": "/React/static/js/453.f9f0f2df.chunk.js",
+    "index.html": "/React/index.html",
+    "main.f885cdef.css.map": "/React/static/css/main.f885cdef.css.map",
+    "main.993a054f.js.map": "/React/static/js/main.993a054f.js.map",
+    "453.f9f0f2df.chunk.js.map": "/React/static/js/453.f9f0f2df.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f885cdef.css",
+    "static/js/main.993a054f.js"
+  ]
+}
