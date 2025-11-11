@@ -1,5 +1,5 @@
 {
-  "homepage":"https://gasaganinikith20.github.io/React",
+  "homepage": "https://gasaganinikith20.github.io/React",
   "name": "topicapp",
   "version": "0.1.0",
   "private": true,
@@ -20,8 +20,8 @@
     "build": "react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject",
-    "Predeploy":"npm run build",
-    "deploy":"gh-pages -d build"
+    "Predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
   },
   "eslintConfig": {
     "extends": [
